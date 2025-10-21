@@ -1,0 +1,118 @@
+/* Basic layout and typography improvements */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header with background image */
+header {
+    background-image: url('background.jpg'); /* Background photo */
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 100px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    list-style-type: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    margin-top: 20px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Section styling */
+section#about {
+    background-color: #f9f9f9;
+}
+
+section#projects,
+section#experience {
+    background-color: #ececec;
+}
+
+section#skills {
+    background-color: #f9f9f9;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Skills section improvements */
+.skill-category ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+.skill-category ul li {
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
+
+/* Profile photo */
+.profile-photo {
+    display: block;
+    margin: 30px auto;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+/* Project styling */
+.project {
+    margin-bottom: 20px;
+}
+
+/* Contact section */
+section#contact ul {
+    list-style-type: none;
+    text-align: center;
+    padding: 0;
+}
+
+section#contact ul li {
+    margin: 5px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #333;
+    color: white;
+}
+
+/* Hover effects */
+nav ul li a:hover {
+    color: #ff6347; /* Accent color on hover */
+}
